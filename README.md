@@ -1,1 +1,1 @@
-NEST JS GLP course
+Backend application developed as the reference project for the GDG Algiers NestJS course. Used to teach NestJS architecture, modules, dependency injection, authentication, PostgreSQL integration, TypeORM, and production backend development practices.
